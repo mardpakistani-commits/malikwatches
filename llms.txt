@@ -1,0 +1,62 @@
+# Malik Watches — price sheet
+
+> Independent watchmaker in Gainesville, Virginia. Mechanical servicing, custom Seiko mods, replica- and homage-friendly bench work, and repairs. Mail-in service nationwide. Contact: service@malikwatches.com. Website: https://malikwatches.com/
+
+This is the full price list in plain text. It matches the website. All prices are in USD and cover labor only unless noted. Shipping and parts are extra.
+
+## How to estimate a price
+
+- Fixed-scope services (Lite Service, Full Service, swaps, and so on) use the service menu below.
+- **Repairs of broken parts use the repair tiers, never the nearest menu item.** For example, the $125 Lite Service is a tune-up with no teardown. It doesn't set the price of a repair.
+- The **$50 evaluation is credited toward any repair the customer approves.** So the total for a repair is the tier price plus parts and shipping. Don't add the $50 on top.
+- Where a job lands within a tier's range depends on how much has to come apart and how risky the work is (see the factors below).
+
+## Repair tiers (broken parts)
+
+| Tier | What it covers | Labor |
+|---|---|---|
+| 1 Minor | Loose or unseated part, stem not engaging, hand catching. No broken parts. | Included in the $50 evaluation |
+| 2 Standard | Broken part replaced from the caseback side. Dial and hands stay on, no drilling. | $75–$125 + parts |
+| 3 Complex | Problem under the dial, a non-standard part, or a high-risk fix. | $150–$250 + parts |
+
+These factors push a job up within Tier 3:
+- Hands, dial, and date works removed to reach the problem
+- Front-loading or monocoque case opened from both sides
+- Broken or sheared screw drilled out of the main plate, with the threads saved or re-tapped
+- Tiny non-standard or clone-specific parts that must be sourced and fitted
+- Chronograph works involved
+
+### Worked examples
+- **Tier 1:** a diver that won't wind because the crown stem isn't seated. The stem is reseated during the evaluation. Total: **$50 + shipping**.
+- **Tier 3 (real job):** a VSF 15510 front-loader whose keyless works wouldn't change positions. The case was opened from both sides, and the hands, dial, and date wheel came off. A click-spring screw had sheared, so its base was drilled out of the main plate and a tiny replacement AP-style screw was sourced and fitted. Then the watch was reassembled and regulated. Total: **$200 labor + parts + shipping**, with the $50 evaluation credited toward it.
+
+## Service menu (fixed scope)
+
+| Service | Price |
+|---|---|
+| Evaluation & diagnosis, mail-in (minor fixes included; credited toward repair) | $50 + shipping |
+| Lite Service: no teardown; inspection, debris removal, demagnetization, rotor attenuation, gaskets and stem greased, regulation if needed (return shipping included) | $125 |
+| Full service, time-only movement (complete teardown, L&R ultrasonic cleaning, Moebius oils) | $250 |
+| Full service, chronograph | $300 |
+| Premium calibers (Rolex 3135 / 3235, 324 / 330 class) | $300 |
+| Custom mod build, 3-hand | $150 + parts |
+| Custom mod build, chronograph | $250 + parts |
+| Dial / hand swap, 3-hand | $75 |
+| Dial / hand swap, day-date (4-hand) | $90 |
+| Dial / hand swap, chronograph | $115 |
+| Movement swap | $75 + movement |
+| Crystal replacement | $50 + crystal |
+| Crown & stem replacement | $40 + parts |
+| Water-resistance seal service & 6-bar test | $50 |
+| Dry pressure test only | $25 |
+| Regulation on the timegrapher | $50 |
+| Rotor silencing | $30 |
+| Demagnetization | $20 |
+| Optional return shipping insurance | $12 |
+
+Swapping the dial and hands together costs the same as swapping either one alone, because it's a single teardown.
+
+## Parts and process
+- Parts are quoted separately, and the customer approves them before work continues.
+- Rep movement parts are usually inexpensive. A complete replacement movement costs about $200 at worst (super clones can cost more).
+- Every job is photographed and documented. The customer ships the watch both ways; insured, tracked shipping is recommended.
